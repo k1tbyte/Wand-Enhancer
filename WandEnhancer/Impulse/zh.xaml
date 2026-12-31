@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer 已停止工作</sys:String>
+    <sys:String x:Key="Intro">收到 DMCA 通知后，我们移除了补丁程序。此版本不会修改 Wand。单机游戏请改用 Impulse。</sys:String>
+    <sys:String x:Key="Trainers">可单独或同时使用 Wand 修改器和你自己的 Cheat Engine 表。</sys:String>
+    <sys:String x:Key="Collections">保存模组组合，下次直接使用，并可自定义热键。</sys:String>
+    <sys:String x:Key="Remote">在游戏内覆盖层或手机上控制模组、查看地图。</sys:String>
+    <sys:String x:Key="Pins">直接在游戏中放置 3D 标记，并查看与标记的距离。</sys:String>
+    <sys:String x:Key="Minimize">最小化</sys:String>
+    <sys:String x:Key="Close">关闭</sys:String>
+    <sys:String x:Key="Download">下载并启动 Impulse</sys:String>
+    <sys:String x:Key="Destination">最新的 Impulse 将解压到 WandEnhancer.exe 所在文件夹。Impulse 启动后，Wand Enhancer 将关闭。</sys:String>
+    <sys:String x:Key="Checking">正在检查最新版本...</sys:String>
+    <sys:String x:Key="Downloading">正在下载 Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">无法启动 {0}。你可以在 WandEnhancer.exe 所在文件夹中打开它。</sys:String>
+    <sys:String x:Key="Retry">重试</sys:String>
+    <sys:String x:Key="NetworkError">无法从 GitHub 下载 Impulse。请检查网络连接或稍后重试。</sys:String>
+    <sys:String x:Key="FileError">无法保存 Impulse。请检查可用空间，并将 WandEnhancer.exe 移到可写入的文件夹。</sys:String>
+    <sys:String x:Key="InvalidArchive">无法验证 Impulse 压缩包。未保存任何文件。</sys:String>
+</ResourceDictionary>

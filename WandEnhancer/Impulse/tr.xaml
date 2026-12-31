@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer artık çalışmıyor</sys:String>
+    <sys:String x:Key="Intro">Bir DMCA bildirimi üzerine yama aracını kaldırdık. Bu sürüm Wand'a dokunmaz. Tek oyunculu oyunlar için Impulse'u deneyin.</sys:String>
+    <sys:String x:Key="Trainers">Wand trainer'larını ve kendi Cheat Engine tablolarınızı ayrı ayrı veya birlikte kullanın.</sys:String>
+    <sys:String x:Key="Collections">Mod setlerini sonraki oturum için kaydedin ve özel kısayol tuşları atayın.</sys:String>
+    <sys:String x:Key="Remote">Modları yönetin ve haritayı katmanda ya da telefonunuzda görün.</sys:String>
+    <sys:String x:Key="Pins">3D pinleri doğrudan oyunun içine yerleştirin ve ne kadar uzakta olduklarını görün.</sys:String>
+    <sys:String x:Key="Minimize">Küçült</sys:String>
+    <sys:String x:Key="Close">Kapat</sys:String>
+    <sys:String x:Key="Download">Impulse'u indir ve başlat</sys:String>
+    <sys:String x:Key="Destination">En son Impulse, WandEnhancer.exe yanına çıkarılacak. Impulse başladığında Wand Enhancer kapanacak.</sys:String>
+    <sys:String x:Key="Checking">En son sürüm denetleniyor...</sys:String>
+    <sys:String x:Key="Downloading">Impulse indiriliyor...</sys:String>
+    <sys:String x:Key="LaunchError">{0} başlatılamadı. WandEnhancer.exe yanından açabilirsiniz.</sys:String>
+    <sys:String x:Key="Retry">Tekrar dene</sys:String>
+    <sys:String x:Key="NetworkError">Impulse GitHub'dan indirilemedi. Bağlantınızı kontrol edin veya daha sonra tekrar deneyin.</sys:String>
+    <sys:String x:Key="FileError">Impulse kaydedilemedi. Boş alanı kontrol edin ve WandEnhancer.exe dosyasını yazabileceğiniz bir klasöre taşıyın.</sys:String>
+    <sys:String x:Key="InvalidArchive">Impulse arşivi doğrulanamadı. Hiçbir dosya kaydedilmedi.</sys:String>
+</ResourceDictionary>

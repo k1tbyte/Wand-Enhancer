@@ -6,7 +6,7 @@ paths:
   - 'scripts/tests/auxiliary-integrity.cs'
 ---
 
-# ASAR patch pipeline
+# ASAR patch pipeline (historical, excluded from the solution)
 
 - Back up and restore both `resources/app.asar` and `resources/app.asar.unpacked`. Every destructive step of `Enhancer.Patch()`, including restoring the pristine files (`PrepareBackups`), stays inside the rollback `try`: a lock mid-restore otherwise leaves a half-empty `app.asar.unpacked` and an unlaunchable Wand.
 - Inject `web-panel/dist` as `remote-panel`. It must already contain `bridge.cjs` and the generated default scripts under `renderer-scripts`; selected and local custom scripts are copied under `remote-panel/renderer-scripts` afterwards.

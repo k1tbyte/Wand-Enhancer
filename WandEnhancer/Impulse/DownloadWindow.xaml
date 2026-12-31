@@ -1,0 +1,103 @@
+<Window x:Class="WandEnhancer.Impulse.DownloadWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="WandEnhancer" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Width="570" SizeToContent="Height" Loaded="FitWorkArea"
+        Foreground="{StaticResource Foreground}" FontFamily="Segoe UI" FontSize="15" UseLayoutRounding="True">
+    <Window.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+    </Window.Resources>
+    <Border CornerRadius="7" Background="{StaticResource Background}" BorderBrush="{StaticResource Border}"
+            BorderThickness="1" Margin="10">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="15" Direction="270" ShadowDepth="2" />
+        </Border.Effect>
+        <DockPanel>
+            <Border DockPanel.Dock="Top" BorderBrush="{StaticResource Border}" BorderThickness="0,0,0,1" Height="55"
+                    Background="Transparent" MouseLeftButtonDown="DragWindow">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="0,0,16,0">
+                        <Button x:Name="MinimizeButton" Style="{StaticResource IconButton}" Click="MinimizeWindow"
+                                ToolTip="{StaticResource Minimize}" Margin="0,0,8,0">
+                            <Rectangle Width="12" Height="1.5" Fill="{StaticResource Foreground}" />
+                        </Button>
+                        <Button x:Name="CloseButton" Style="{StaticResource IconButton}" Click="CloseWindow"
+                                ToolTip="{StaticResource Close}">
+                            <Path Data="{StaticResource CloseIcon}" Fill="{StaticResource Foreground}" Stretch="Uniform" Width="13" Height="13" />
+                        </Button>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Path Data="{StaticResource Logo}" Fill="White" Stretch="Uniform" Width="32" Height="32" Margin="25,0,10,0" />
+                        <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" FontSize="18" FontWeight="Bold" />
+                        <TextBlock x:Name="VersionLabel" Margin="6,6,0,0" FontSize="11" Foreground="{StaticResource MutedForeground}" />
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="26,20,26,22">
+                    <TextBlock Text="{StaticResource Notice}" FontSize="23" FontWeight="SemiBold" />
+                    <TextBlock Text="{StaticResource Intro}" Foreground="#BDBDC7" Margin="0,8,0,20" />
+                    <Border CornerRadius="14" BorderBrush="#283C36" BorderThickness="1" Padding="22,20">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0.65,0.75">
+                                <GradientStop Color="#122D28" />
+                                <GradientStop Color="#151519" Offset="1" />
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <StackPanel>
+                            <StackPanel.Resources>
+                                <Style TargetType="Path">
+                                    <Setter Property="Stroke" Value="{StaticResource Primary}" />
+                                    <Setter Property="StrokeThickness" Value="1.7" />
+                                    <Setter Property="StrokeLineJoin" Value="Round" />
+                                    <Setter Property="StrokeStartLineCap" Value="Round" />
+                                    <Setter Property="StrokeEndLineCap" Value="Round" />
+                                    <Setter Property="VerticalAlignment" Value="Center" />
+                                    <Setter Property="Width" Value="36" />
+                                </Style>
+                            </StackPanel.Resources>
+                            <DockPanel LastChildFill="False">
+                                <Path Data="M0,14 H7 L12,2 19,26 24,14 H31" StrokeThickness="2.8" />
+                                <TextBlock Margin="6,0,0,0" Text="Impulse" FontSize="26" FontWeight="Bold" />
+                                <TextBlock DockPanel.Dock="Right" Text="Windows 10 / 11  ·  x64" FontSize="13" Foreground="#BDBDC7" />
+                            </DockPanel>
+                            <DockPanel Margin="0,20,0,0">
+                                <Path Data="M3,6 H9 M13,6 H23 M9,3 V9 H13 V3 Z M3,17 H15 M19,17 H23 M15,14 V20 H19 V14 Z" />
+                                <TextBlock Text="{StaticResource Trainers}" />
+                            </DockPanel>
+                            <DockPanel Margin="0,14,0,0">
+                                <Path Data="M3,4 H23 V19 H3 Z M7,9 H8 M12,9 H13 M17,9 H18 M9,14 H17" />
+                                <TextBlock Text="{StaticResource Collections}" />
+                            </DockPanel>
+                            <DockPanel Margin="0,14,0,0">
+                                <Path Data="M9,1 H17 Q19,1 19,3 V20 Q19,22 17,22 H9 Q7,22 7,20 V3 Q7,1 9,1 Z M12,18 H14" />
+                                <TextBlock Text="{StaticResource Remote}" />
+                            </DockPanel>
+                            <DockPanel Margin="0,14,0,0">
+                                <Path Data="M13,23 C11,20 5,15 5,9 A8,8 0 1 1 21,9 C21,15 15,20 13,23 Z M16,9 A3,3 0 1 0 10,9 A3,3 0 1 0 16,9" />
+                                <TextBlock x:Name="PinsLabel" Text="{StaticResource Pins}" />
+                            </DockPanel>
+                        </StackPanel>
+                    </Border>
+                    <Button x:Name="DownloadButton" Click="Download" Margin="0,20,0,0" Padding="14,12"
+                            Style="{StaticResource ColoredButton}" Content="{StaticResource Download}"
+                            FontWeight="SemiBold" FontSize="16" />
+                    <TextBlock TextAlignment="Center" FontSize="13" Margin="0,13,0,6">
+                        <Hyperlink x:Name="SourceLink" RequestNavigate="OpenRepository" Foreground="{StaticResource Primary}">
+                            <InlineUIContainer BaselineAlignment="Center">
+                                <Path Data="{StaticResource GitHub}" Fill="{StaticResource Primary}" Stretch="Uniform" Width="16" Height="16" />
+                            </InlineUIContainer>
+                            <Run x:Name="SourceLabel" />
+                        </Hyperlink>
+                    </TextBlock>
+                    <TextBlock x:Name="Status" Text="{StaticResource Destination}" TextAlignment="Center" FontSize="13"
+                               AutomationProperties.LiveSetting="Polite" Foreground="{StaticResource MutedForeground}" />
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+    </Border>
+</Window>

@@ -1,5 +1,5 @@
 name: Bug report
-description: Create a report to help us improve
+description: Report a build, translation or Impulse download issue
 title: '[Bug]: '
 labels: ["bug"]
 assignees:
@@ -8,98 +8,29 @@ body:
   - type: markdown
     attributes:
       value: |
-        **STOP BEFORE YOU POST: THIS PROJECT DOES NOT PUBLISH OFFICIAL EXECUTABLE DOWNLOADS.**
-        Build WandEnhancer yourself from your own fork or local source. If you downloaded an executable from YouTube, Discord, a mirror, or any other third-party website, treat it as untrusted. Do not open issues about third-party binaries or stolen accounts here - this project is not related to those downloads.
-
-        **Please attach logs. Reports without them are hard to investigate and may be closed.** Launcher logs help the most, the enhancer log is a useful addition.
-
-        Check these first, they cause most reports:
-        - Wand updates itself in the background and the new version is not patched. Run Restore, then Patch again, or enable **Auto-apply after updates** / **Disable updates** in the patch dialog.
-        - Antivirus quarantined or blocked patched Wand files. Check Windows Security > Protection history and your antivirus quarantine, then add an exclusion for the Wand folder.
-
+        Wand Enhancer no longer patches Wand. This repository does not publish executables.
+        For problems inside Impulse, use the [Impulse issue tracker](https://github.com/tweak-for-me/impulse/issues).
   - type: checkboxes
     id: build_source_check
     attributes:
-      label: Build Source Confirmation (REQUIRED)
-      description: You must check this box to proceed.
+      label: Build source
       options:
-        - label: I confirm that I built WandEnhancer myself from my own fork or local source, and did not download an executable from YouTube, Discord, mirrors, issue comments, or any other third-party website.
+        - label: I used my own fork or a local source build, not a third-party executable.
           required: true
-
   - type: input
-    id: client_version
-    attributes:
-      label: Client (Wand) version
-      description: Include the exact version and stable/beta channel (for example, 12.52.0 stable).
-    validations:
-      required: true
-
-  - type: input
-    id: enhancer_version
-    attributes:
-      label: Enhancer version
-      description: What version of this tool are you using?
-    validations:
-      required: true
-
-  - type: textarea
     id: build_commit
     attributes:
-      label: Build commit
-      description: Copy the source commit SHA from your Actions run or launcher.log. A version number alone cannot tell builds apart. No upstream pull request is needed to build your fork.
-      placeholder: "master, commit abc1234"
+      label: Source commit or link to the failed Actions run
     validations:
       required: true
-
-  - type: textarea
-    id: patch_selection
+  - type: input
+    id: windows
     attributes:
-      label: Selected patches and installation state
-      description: List the enabled patches and whether this is a fresh installation, upgrade, automatic re-patch, or Restore.
-    validations:
-      required: true
-
-  - type: textarea
-    id: launcher_logs
-    attributes:
-      label: Launcher logs (strongly recommended)
-      description: Paste launcher.log and launcher.prev.log from the Wand installation root (usually %LOCALAPPDATA%\Wand). If they do not exist, write "absent". Also say whether Wand opens after Restore. Redact personal paths; never include tokens, account storage dumps or executables.
-
-  - type: textarea
-    id: enhancer_logs
-    attributes:
-      label: Enhancer logs (recommended)
-      description: Right after the failure, click **Copy logs to clipboard** in the WandEnhancer window and paste the text here.
-
+      label: Windows version and display language
   - type: textarea
     id: bug_description
     attributes:
-      label: Describe the bug
-      description: A clear and concise description of what the bug is.
+      label: What happened?
+      description: Include steps to reproduce, what you expected and any error message. Remove personal paths. Do not upload executables.
     validations:
       required: true
-
-  - type: textarea
-    id: reproduce
-    attributes:
-      label: To Reproduce
-      description: Steps to reproduce the behavior.
-      value: |
-        1. Go to '...'
-        2. Click on '....'
-        3. Scroll down to '....'
-        4. See error
-    validations:
-      required: false
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected behavior
-      description: A clear and concise description of what you expected to happen.
-
-  - type: textarea
-    id: additional_context
-    attributes:
-      label: Screenshots & Additional context
-      description: Drag and drop screenshots here, or add any other context about the problem.

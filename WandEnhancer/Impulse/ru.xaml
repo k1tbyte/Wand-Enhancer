@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer больше не работает</sys:String>
+    <sys:String x:Key="Intro">После жалобы по DMCA мы убрали патчер. Эта версия не меняет файлы Wand. Для одиночных игр попробуйте Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Запускайте трейнеры Wand и свои таблицы Cheat Engine вместе или по отдельности.</sys:String>
+    <sys:String x:Key="Collections">Сохраняйте моды в наборы для следующего запуска и назначайте горячие клавиши.</sys:String>
+    <sys:String x:Key="Remote">Управляйте модами и смотрите карту с телефона или в оверлее, не выходя из игры.</sys:String>
+    <sys:String x:Key="Pins">Ставьте 3D-метки прямо в игре одной клавишей и следите за расстоянием до них.</sys:String>
+    <sys:String x:Key="Minimize">Свернуть</sys:String>
+    <sys:String x:Key="Close">Закрыть</sys:String>
+    <sys:String x:Key="Download">Скачать и запустить Impulse</sys:String>
+    <sys:String x:Key="Destination">Последняя версия Impulse распакуется рядом с WandEnhancer.exe. После запуска Impulse это окно закроется.</sys:String>
+    <sys:String x:Key="Checking">Проверяем последний релиз...</sys:String>
+    <sys:String x:Key="Downloading">Скачиваем Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Не удалось запустить {0}. Файл лежит рядом с WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Повторить загрузку</sys:String>
+    <sys:String x:Key="NetworkError">Не удалось скачать Impulse с GitHub. Проверьте подключение к сети или повторите попытку позже.</sys:String>
+    <sys:String x:Key="FileError">Не удалось сохранить Impulse. Проверьте свободное место и перенесите WandEnhancer.exe в папку с правом записи.</sys:String>
+    <sys:String x:Key="InvalidArchive">Архив Impulse не прошёл проверку. Файл не сохранён.</sys:String>
+</ResourceDictionary>

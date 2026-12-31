@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer ya no funciona</sys:String>
+    <sys:String x:Key="Intro">Hemos retirado el parcheador tras un aviso DMCA. Esta versión no modifica Wand. Para juegos de un jugador, prueba Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Usa los trainers de Wand y tus propias tablas de Cheat Engine, por separado o juntos.</sys:String>
+    <sys:String x:Key="Collections">Guarda conjuntos de mods para tu próxima sesión y asigna atajos personalizados.</sys:String>
+    <sys:String x:Key="Remote">Controla los mods y consulta el mapa en el overlay o en el móvil.</sys:String>
+    <sys:String x:Key="Pins">Coloca pines 3D directamente en el juego y consulta a qué distancia están.</sys:String>
+    <sys:String x:Key="Minimize">Minimizar</sys:String>
+    <sys:String x:Key="Close">Cerrar</sys:String>
+    <sys:String x:Key="Download">Descargar e iniciar Impulse</sys:String>
+    <sys:String x:Key="Destination">El último Impulse se extraerá junto a WandEnhancer.exe. Wand Enhancer se cerrará cuando Impulse se inicie.</sys:String>
+    <sys:String x:Key="Checking">Comprobando la última versión...</sys:String>
+    <sys:String x:Key="Downloading">Descargando Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">No se pudo iniciar {0}. Puedes abrirlo junto a WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Reintentar</sys:String>
+    <sys:String x:Key="NetworkError">No se pudo descargar Impulse desde GitHub. Comprueba tu conexión o inténtalo de nuevo más tarde.</sys:String>
+    <sys:String x:Key="FileError">No se pudo guardar Impulse. Comprueba el espacio libre y mueve WandEnhancer.exe a una carpeta con permiso de escritura.</sys:String>
+    <sys:String x:Key="InvalidArchive">No se pudo verificar el archivo de Impulse. No se guardó ningún fichero.</sys:String>
+</ResourceDictionary>

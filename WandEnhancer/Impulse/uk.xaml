@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer більше не працює</sys:String>
+    <sys:String x:Key="Intro">Ми прибрали патчер після повідомлення DMCA. Ця версія не змінює Wand. Для одиночних ігор спробуйте Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Користуйтеся трейнерами Wand і власними таблицями Cheat Engine окремо або разом.</sys:String>
+    <sys:String x:Key="Collections">Зберігайте набори модів для наступної сесії та призначайте власні гарячі клавіші.</sys:String>
+    <sys:String x:Key="Remote">Керуйте модами та дивіться карту в оверлеї або на телефоні.</sys:String>
+    <sys:String x:Key="Pins">Ставте 3D-мітки просто в грі та стежте за відстанню до них.</sys:String>
+    <sys:String x:Key="Minimize">Згорнути</sys:String>
+    <sys:String x:Key="Close">Закрити</sys:String>
+    <sys:String x:Key="Download">Завантажити та запустити Impulse</sys:String>
+    <sys:String x:Key="Destination">Останній Impulse буде розпаковано поруч із WandEnhancer.exe. Wand Enhancer закриється після запуску Impulse.</sys:String>
+    <sys:String x:Key="Checking">Перевірка останнього випуску...</sys:String>
+    <sys:String x:Key="Downloading">Завантаження Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Не вдалося запустити {0}. Ви можете відкрити його поруч із WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Спробувати ще раз</sys:String>
+    <sys:String x:Key="NetworkError">Не вдалося завантажити Impulse з GitHub. Перевірте підключення або спробуйте пізніше.</sys:String>
+    <sys:String x:Key="FileError">Не вдалося зберегти Impulse. Перевірте вільне місце та перемістіть WandEnhancer.exe в папку, до якої є доступ на запис.</sys:String>
+    <sys:String x:Key="InvalidArchive">Не вдалося перевірити архів Impulse. Файл не збережено.</sys:String>
+</ResourceDictionary>

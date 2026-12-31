@@ -5,7 +5,7 @@ paths:
   - 'WandEnhancer/Patches/remote-bridge-*.js'
 ---
 
-# Remote bridge and renderer scripts
+# Remote bridge and renderer scripts (historical, excluded from the build)
 
 - The default port is `3223`. Keep bridge and frontend constants aligned; C# must not duplicate the presentation URL or port.
 - Shared protocol version, port and HTTP/WS paths live in `web-panel/protocol/web-contract.json`. Bridge-only IPC channels, WS opcodes and renderer injection delays live in `web-panel/bridge/src/constants.ts`. Never redeclare them inline.

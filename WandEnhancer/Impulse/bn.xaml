@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer আর কাজ করে না</sys:String>
+    <sys:String x:Key="Intro">DMCA নোটিসের পর আমরা প্যাচারটি সরিয়ে দিয়েছি। এই সংস্করণ Wand-এ কোনো পরিবর্তন করে না। সিঙ্গেল-প্লেয়ার গেমের জন্য Impulse ব্যবহার করে দেখুন।</sys:String>
+    <sys:String x:Key="Trainers">Wand ট্রেইনার এবং নিজের Cheat Engine টেবিল আলাদা বা একসাথে ব্যবহার করুন।</sys:String>
+    <sys:String x:Key="Collections">পরের সেশনের জন্য মডের সেট সেভ করুন এবং নিজের পছন্দের হটকি দিন।</sys:String>
+    <sys:String x:Key="Remote">ওভারলে বা ফোন থেকে মড নিয়ন্ত্রণ করুন এবং ম্যাপ দেখুন।</sys:String>
+    <sys:String x:Key="Pins">গেমের ভেতরেই সরাসরি 3D পিন বসান এবং সেগুলো কত দূরে তা দেখুন।</sys:String>
+    <sys:String x:Key="Minimize">ছোট করুন</sys:String>
+    <sys:String x:Key="Close">বন্ধ করুন</sys:String>
+    <sys:String x:Key="Download">Impulse ডাউনলোড করে চালু করুন</sys:String>
+    <sys:String x:Key="Destination">সর্বশেষ Impulse WandEnhancer.exe-এর পাশে আনপ্যাক করা হবে। Impulse চালু হলে Wand Enhancer বন্ধ হয়ে যাবে।</sys:String>
+    <sys:String x:Key="Checking">সর্বশেষ রিলিজ দেখা হচ্ছে...</sys:String>
+    <sys:String x:Key="Downloading">Impulse ডাউনলোড হচ্ছে...</sys:String>
+    <sys:String x:Key="LaunchError">{0} চালু করা যায়নি। আপনি এটি WandEnhancer.exe-এর পাশে খুলতে পারেন।</sys:String>
+    <sys:String x:Key="Retry">আবার চেষ্টা করুন</sys:String>
+    <sys:String x:Key="NetworkError">GitHub থেকে Impulse ডাউনলোড করা যায়নি। ইন্টারনেট সংযোগ দেখুন বা পরে আবার চেষ্টা করুন।</sys:String>
+    <sys:String x:Key="FileError">Impulse সেভ করা যায়নি। খালি জায়গা দেখুন এবং WandEnhancer.exe এমন ফোল্ডারে সরান যেখানে লেখা যায়।</sys:String>
+    <sys:String x:Key="InvalidArchive">Impulse আর্কাইভ যাচাই করা যায়নি। কোনো ফাইল সেভ করা হয়নি।</sys:String>
+</ResourceDictionary>

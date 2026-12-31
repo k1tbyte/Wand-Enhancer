@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer は動作しなくなりました</sys:String>
+    <sys:String x:Key="Intro">DMCA 通知を受け、パッチャーを削除しました。このバージョンは Wand を変更しません。シングルプレイのゲームには Impulse をお試しください。</sys:String>
+    <sys:String x:Key="Trainers">Wand のトレーナーと自分の Cheat Engine テーブルを、別々でも一緒でも使えます。</sys:String>
+    <sys:String x:Key="Collections">MOD のセットを保存して次回に使え、ホットキーも自由に設定できます。</sys:String>
+    <sys:String x:Key="Remote">オーバーレイやスマートフォンから MOD の操作やマップの確認ができます。</sys:String>
+    <sys:String x:Key="Pins">ゲーム内に 3D ピンを直接置いて、距離を確認できます。</sys:String>
+    <sys:String x:Key="Minimize">最小化</sys:String>
+    <sys:String x:Key="Close">閉じる</sys:String>
+    <sys:String x:Key="Download">Impulse をダウンロードして起動</sys:String>
+    <sys:String x:Key="Destination">最新の Impulse を WandEnhancer.exe と同じ場所に展開します。Impulse が起動すると Wand Enhancer は終了します。</sys:String>
+    <sys:String x:Key="Checking">最新リリースを確認しています...</sys:String>
+    <sys:String x:Key="Downloading">Impulse をダウンロードしています...</sys:String>
+    <sys:String x:Key="LaunchError">{0} を起動できませんでした。WandEnhancer.exe と同じ場所から開けます。</sys:String>
+    <sys:String x:Key="Retry">再試行</sys:String>
+    <sys:String x:Key="NetworkError">GitHub から Impulse をダウンロードできませんでした。接続を確認するか、後でもう一度お試しください。</sys:String>
+    <sys:String x:Key="FileError">Impulse を保存できませんでした。空き容量を確認し、WandEnhancer.exe を書き込み可能なフォルダーに移動してください。</sys:String>
+    <sys:String x:Key="InvalidArchive">Impulse のアーカイブを検証できませんでした。ファイルは保存されていません。</sys:String>
+</ResourceDictionary>

@@ -1,10 +1,14 @@
 ---
 paths:
-  - 'WandEnhancer/Core/UpdateNotifier.cs'
+  - 'WandEnhancer/App.xaml*'
+  - 'WandEnhancer/Impulse/**'
   - 'WandEnhancer/WandEnhancer.csproj'
+  - '.github/workflows/build.yml'
 ---
 
-# Update notifications
+# Impulse download
 
-- Opt-in at compile time through the `EnableUpdateNotifications` MSBuild property and the `ENABLE_UPDATE_NOTIFICATIONS` symbol. Default and official builds exclude `UpdateNotifier` and its network code entirely.
-- The opt-in variant checks only GitHub's latest public release. The check is on by default (`AppSettings.CheckUpdates`); `CheckPrereleases` also reads the releases list. It shows a native Windows notification and a header badge. Clicking either opens the `UpdatePopup` notes modal on the UI thread (the release page when only the launcher runs). It never downloads or installs anything.
+- No background checks or alternate startup modes. Only the download button fetches a release. The repository link opens the public Impulse page in the default browser.
+- Verify the latest stable Impulse asset's size and SHA-256 before extracting the single root executable. Preserve Windows internet-zone checks. Never overwrite or launch an existing file.
+- Keep all translations in the executable. Use the Windows UI language with English fallback.
+- Only forks upload build artifacts. Releases never include executables.
