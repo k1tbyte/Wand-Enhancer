@@ -4,7 +4,7 @@ paths:
   - 'WandEnhancer/Patches/*.js'
 ---
 
-# Patch engine
+# Patch engine (historical, no code or payloads in the build)
 
 - Patches are located structurally, not by shape. Anchor on something Wand does not rename between builds (an API endpoint, an IPC channel name, a public method name), then walk the delimiters with `Core/Js/JsCursor.cs` to the edit site. Identifiers that do change are read out of the located region, never baked into a pattern. A rebuild that only reminifies needs no change.
 - No regex across a whole method body or bundle. Scope patterns to a located `JsFunction` via `Resolve`, so they run on a few hundred characters.

@@ -5,9 +5,9 @@ paths:
   - 'web-panel/scripts/verify-dist.mjs'
 ---
 
-# Web panel
+# Web panel (historical)
 
-- The desktop patcher embeds the panel and injects it into Wand's `app.asar`, so it must stay small.
+- The WPF solution no longer builds or embeds the panel.
 - Production builds contain no mock data, debug routes, sourcemaps, local fonts, heavy icon libraries or runtime class-helper packages; `web-panel/scripts/verify-dist.mjs` enforces the list. Mock and demo data is dev-only, reached through `import.meta.env.DEV` dynamic imports.
 - Source uses React-compatible imports; production resolves them to Preact aliases in `web-panel/vite.config.ts`. UI is Tailwind plus the small local primitives in `web-panel/src/shared/ui/`.
 - All `localStorage` access goes through `web-panel/src/shared/storage.ts` (`loadJson`, `saveJson`, `loadStringSet`, `saveStringSet`). Do not bring back per-feature `try/catch` and `JSON.parse`. Trainer and game storage IDs come from `getTrainerStorageId(trainer)` (`gameId`, then `titleId`, then `trainerId`, then `'global'`); never re-implement that precedence inline.

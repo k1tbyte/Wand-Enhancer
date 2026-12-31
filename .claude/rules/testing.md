@@ -8,11 +8,7 @@ paths:
 
 # Testing
 
-- Tests use temporary fixtures, never a real Wand installation. Do not run mutation experiments against the live install.
-- Desktop state and interop regressions go in `scripts/test-desktop.ps1`. Write a regression test with every fix and check that it fails without the fix.
-- `scripts/test-patch-locators.ps1 -AssemblyPath .\WandEnhancer\bin\Release\WandEnhancer.exe -BundleDirectory <extracted original bundle>` applies patches to temporary copies and runs `node --check`. Its default synthetic fixtures cover prettified and reminified identifiers separately.
-- `scripts/test-auxiliary-integrity.ps1` works on copied auxiliary service files only.
-- Never commit proprietary extracted bundles. `.source` and `.sources` are for reverse-engineering sessions and stay out of git.
-- Web tests run in Vitest with jsdom and sit next to the module they cover. `pnpm test` builds the bridge first.
-- `web-panel/scripts/docs-refs.test.ts` fails when a rule in `.claude/rules/` names a path that no longer exists, or its `paths` match no file. Rename the reference together with the file.
-- Manual pre-release checks are listed in CONTRIBUTING.md.
+- `build.cmd` runs `scripts/test-impulse.ps1` against the compiled executable. Keep the build offline. Exercise the WPF window without showing it, and use `scripts/tests/impulse.cs` for synthetic HTTP responses and process starts.
+- Add a regression check with each fix. Use temporary fixtures only. Never run downloaded code or touch a real Wand installation.
+- Historical patch and panel tests are not part of the desktop build. Never commit extracted bundles.
+- `web-panel/scripts/docs-refs.test.ts` fails when a rule names a missing file or a `paths` glob matches nothing. Update references with the files.

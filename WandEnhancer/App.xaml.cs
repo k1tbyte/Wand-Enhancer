@@ -1,27 +1,21 @@
 ﻿using System;
-using System.Threading.Tasks;
+using System.Globalization;
 using System.Windows;
-using WandEnhancer.Core;
-using WandEnhancer.Core.Services;
-using WandEnhancer.View.MainWindow;
-using MessageBox = System.Windows.Forms.MessageBox;
 
 namespace WandEnhancer
 {
-    /// <summary>
-    /// Interaction logic for App.xaml
-    /// </summary>
     public partial class App
     {
         protected override void OnStartup(StartupEventArgs e)
         {
-            LocalizationManager.Initialize();
-            this.MainWindow.Show();
-        }
-
-        public new static void Shutdown()
-        {
-            Current.Dispatcher.Invoke(() => Current.Shutdown());
+            var language = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+            var supported = new[] { "bn", "de", "es", "fr", "it", "ja", "pl", "pt", "ru", "tr", "uk", "zh" };
+            if (Array.IndexOf(supported, language) < 0) language = "en";
+            Resources.MergedDictionaries.Add(new ResourceDictionary
+            {
+                Source = new Uri($"Impulse/{language}.xaml", UriKind.Relative)
+            });
+            base.OnStartup(e);
         }
     }
 }

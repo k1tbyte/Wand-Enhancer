@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">O Wand Enhancer não funciona mais</sys:String>
+    <sys:String x:Key="Intro">Removemos o patcher após uma notificação DMCA. Esta versão não altera o Wand. Para jogos single-player, experimente o Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Use os trainers do Wand e suas próprias tabelas do Cheat Engine, separados ou juntos.</sys:String>
+    <sys:String x:Key="Collections">Salve conjuntos de mods para a próxima sessão e defina atalhos personalizados.</sys:String>
+    <sys:String x:Key="Remote">Controle os mods e veja o mapa no overlay ou no celular.</sys:String>
+    <sys:String x:Key="Pins">Coloque pins 3D diretamente no jogo e veja a que distância estão.</sys:String>
+    <sys:String x:Key="Minimize">Minimizar</sys:String>
+    <sys:String x:Key="Close">Fechar</sys:String>
+    <sys:String x:Key="Download">Baixar e iniciar o Impulse</sys:String>
+    <sys:String x:Key="Destination">O Impulse mais recente será extraído ao lado do WandEnhancer.exe. O Wand Enhancer será fechado quando o Impulse iniciar.</sys:String>
+    <sys:String x:Key="Checking">Verificando a versão mais recente...</sys:String>
+    <sys:String x:Key="Downloading">Baixando o Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Não foi possível iniciar {0}. Você pode abri-lo ao lado do WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Tentar novamente</sys:String>
+    <sys:String x:Key="NetworkError">Não foi possível baixar o Impulse do GitHub. Verifique sua conexão ou tente novamente mais tarde.</sys:String>
+    <sys:String x:Key="FileError">Não foi possível salvar o Impulse. Verifique o espaço livre e mova o WandEnhancer.exe para uma pasta com permissão de gravação.</sys:String>
+    <sys:String x:Key="InvalidArchive">Não foi possível verificar o arquivo do Impulse. Nenhum arquivo foi salvo.</sys:String>
+</ResourceDictionary>

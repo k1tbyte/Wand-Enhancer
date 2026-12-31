@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer już nie działa</sys:String>
+    <sys:String x:Key="Intro">Usunęliśmy patcher po zgłoszeniu DMCA. Ta wersja nie zmienia Wand. W grach jednoosobowych wypróbuj Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Używaj trainerów Wand i własnych tabel Cheat Engine osobno lub razem.</sys:String>
+    <sys:String x:Key="Collections">Zapisuj zestawy modów na kolejną sesję i przypisuj własne skróty klawiszowe.</sys:String>
+    <sys:String x:Key="Remote">Steruj modami i sprawdzaj mapę w nakładce lub na telefonie.</sys:String>
+    <sys:String x:Key="Pins">Umieszczaj piny 3D bezpośrednio w grze i sprawdzaj, jak daleko są.</sys:String>
+    <sys:String x:Key="Minimize">Minimalizuj</sys:String>
+    <sys:String x:Key="Close">Zamknij</sys:String>
+    <sys:String x:Key="Download">Pobierz i uruchom Impulse</sys:String>
+    <sys:String x:Key="Destination">Najnowszy Impulse zostanie rozpakowany obok WandEnhancer.exe. Wand Enhancer zamknie się po uruchomieniu Impulse.</sys:String>
+    <sys:String x:Key="Checking">Sprawdzanie najnowszego wydania...</sys:String>
+    <sys:String x:Key="Downloading">Pobieranie Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Nie udało się uruchomić {0}. Możesz otworzyć go obok pliku WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Spróbuj ponownie</sys:String>
+    <sys:String x:Key="NetworkError">Nie udało się pobrać Impulse z GitHub. Sprawdź połączenie lub spróbuj później.</sys:String>
+    <sys:String x:Key="FileError">Nie udało się zapisać Impulse. Sprawdź wolne miejsce i przenieś WandEnhancer.exe do folderu z uprawnieniami do zapisu.</sys:String>
+    <sys:String x:Key="InvalidArchive">Nie udało się zweryfikować archiwum Impulse. Plik nie został zapisany.</sys:String>
+</ResourceDictionary>

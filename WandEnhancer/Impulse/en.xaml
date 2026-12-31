@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer no longer works</sys:String>
+    <sys:String x:Key="Intro">We removed the patcher after a DMCA notice. This version leaves Wand untouched. For single-player games, try Impulse instead.</sys:String>
+    <sys:String x:Key="Trainers">Use Wand trainers and your own Cheat Engine tables, separately or together.</sys:String>
+    <sys:String x:Key="Collections">Save mod collections and set custom hotkeys.</sys:String>
+    <sys:String x:Key="Remote">Use the overlay or your phone to control mods and check the map without leaving the game.</sys:String>
+    <sys:String x:Key="Pins">Press a key to place a 3D pin right in the game and track the distance as you move.</sys:String>
+    <sys:String x:Key="Minimize">Minimize</sys:String>
+    <sys:String x:Key="Close">Close</sys:String>
+    <sys:String x:Key="Download">Download and launch Impulse</sys:String>
+    <sys:String x:Key="Destination">The latest version of Impulse will be extracted next to WandEnhancer.exe. Wand Enhancer will close when Impulse starts.</sys:String>
+    <sys:String x:Key="Checking">Checking the latest release...</sys:String>
+    <sys:String x:Key="Downloading">Downloading Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Could not start {0}. You can open it from the folder containing WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Try again</sys:String>
+    <sys:String x:Key="NetworkError">Could not download Impulse from GitHub. Check your connection or try again later.</sys:String>
+    <sys:String x:Key="FileError">Could not save Impulse. Check free space and move WandEnhancer.exe to a folder you can write to.</sys:String>
+    <sys:String x:Key="InvalidArchive">Could not verify the Impulse archive. No file was saved.</sys:String>
+</ResourceDictionary>

@@ -1,0 +1,23 @@
+name: Build executable
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build and test
+        run: .\build.cmd
+      - uses: actions/upload-artifact@v6
+        if: github.event.repository.fork && github.event_name != 'pull_request'
+        with:
+          name: WandEnhancer-unsigned
+          path: WandEnhancer/bin/Release/WandEnhancer.exe
+          if-no-files-found: error

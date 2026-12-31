@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer ne fonctionne plus</sys:String>
+    <sys:String x:Key="Intro">Nous avons retiré le patcher après une notification DMCA. Cette version ne modifie pas Wand. Pour les jeux solo, essayez plutôt Impulse.</sys:String>
+    <sys:String x:Key="Trainers">Utilisez les trainers Wand et vos propres tables Cheat Engine, séparément ou ensemble.</sys:String>
+    <sys:String x:Key="Collections">Enregistrez des ensembles de mods pour votre prochaine session et définissez des raccourcis personnalisés.</sys:String>
+    <sys:String x:Key="Remote">Contrôlez les mods et consultez la carte dans l'overlay ou sur votre téléphone.</sys:String>
+    <sys:String x:Key="Pins">Placez des repères 3D directement dans le jeu et voyez à quelle distance ils se trouvent.</sys:String>
+    <sys:String x:Key="Minimize">Réduire</sys:String>
+    <sys:String x:Key="Close">Fermer</sys:String>
+    <sys:String x:Key="Download">Télécharger et lancer Impulse</sys:String>
+    <sys:String x:Key="Destination">La dernière version d'Impulse sera extraite à côté de WandEnhancer.exe. Wand Enhancer se fermera dès qu'Impulse démarrera.</sys:String>
+    <sys:String x:Key="Checking">Recherche de la dernière version...</sys:String>
+    <sys:String x:Key="Downloading">Téléchargement d'Impulse...</sys:String>
+    <sys:String x:Key="LaunchError">Impossible de lancer {0}. Vous pouvez l'ouvrir à côté de WandEnhancer.exe.</sys:String>
+    <sys:String x:Key="Retry">Réessayer</sys:String>
+    <sys:String x:Key="NetworkError">Impossible de télécharger Impulse depuis GitHub. Vérifiez votre connexion ou réessayez plus tard.</sys:String>
+    <sys:String x:Key="FileError">Impossible d'enregistrer Impulse. Vérifiez l'espace libre et déplacez WandEnhancer.exe dans un dossier accessible en écriture.</sys:String>
+    <sys:String x:Key="InvalidArchive">Impossible de vérifier l'archive Impulse. Aucun fichier n'a été enregistré.</sys:String>
+</ResourceDictionary>

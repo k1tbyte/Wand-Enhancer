@@ -7,7 +7,7 @@ paths:
   - 'WandEnhancer/Utils/**'
 ---
 
-# Auto-apply after update
+# Auto-apply after update (historical, no launcher or watcher in the build)
 
 - Launcher redirection alone cannot catch an update: Squirrel rewrites the root `<Brand>.exe` stub while applying the update (`ApplyReleasesImpl: ... Rigging execution stub ...`), which erases our launcher before it runs again. So `Enhancer.Patch()` treats the two concerns separately:
   - `LauncherDeployment.Deploy` / `Restore` depend only on `_strategy.RequiresLauncherAlways` (true for Supervised, which intercepts every launch for in-memory patching).

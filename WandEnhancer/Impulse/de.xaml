@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Notice">Wand Enhancer funktioniert nicht mehr</sys:String>
+    <sys:String x:Key="Intro">Nach einer DMCA-Meldung haben wir den Patcher entfernt. Diese Version verändert Wand nicht. Für Einzelspielerspiele probiere stattdessen Impulse aus.</sys:String>
+    <sys:String x:Key="Trainers">Nutze Wand-Trainer und deine eigenen Cheat-Engine-Tabellen, einzeln oder zusammen.</sys:String>
+    <sys:String x:Key="Collections">Speichere Mod-Sets für die nächste Sitzung und lege eigene Hotkeys fest.</sys:String>
+    <sys:String x:Key="Remote">Steuere Mods und sieh die Karte im Overlay oder auf dem Handy.</sys:String>
+    <sys:String x:Key="Pins">Platziere 3D-Pins direkt im Spiel und sieh, wie weit sie entfernt sind.</sys:String>
+    <sys:String x:Key="Minimize">Minimieren</sys:String>
+    <sys:String x:Key="Close">Schließen</sys:String>
+    <sys:String x:Key="Download">Impulse herunterladen und starten</sys:String>
+    <sys:String x:Key="Destination">Die neueste Impulse-Version wird neben WandEnhancer.exe entpackt. Wand Enhancer wird geschlossen, sobald Impulse startet.</sys:String>
+    <sys:String x:Key="Checking">Neueste Version wird geprüft...</sys:String>
+    <sys:String x:Key="Downloading">Impulse wird heruntergeladen...</sys:String>
+    <sys:String x:Key="LaunchError">{0} konnte nicht gestartet werden. Du kannst es neben WandEnhancer.exe öffnen.</sys:String>
+    <sys:String x:Key="Retry">Erneut versuchen</sys:String>
+    <sys:String x:Key="NetworkError">Impulse konnte nicht von GitHub heruntergeladen werden. Prüfe deine Verbindung oder versuche es später erneut.</sys:String>
+    <sys:String x:Key="FileError">Impulse konnte nicht gespeichert werden. Prüfe den freien Speicherplatz und verschiebe WandEnhancer.exe in einen beschreibbaren Ordner.</sys:String>
+    <sys:String x:Key="InvalidArchive">Das Impulse-Archiv konnte nicht überprüft werden. Es wurde keine Datei gespeichert.</sys:String>
+</ResourceDictionary>
